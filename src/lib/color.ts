@@ -21,11 +21,7 @@ export function normalizeHex(input: string): string | null {
  * Converts a 6-character hex string to RGB values.
  */
 export function hexToRgb(hex: string): [number, number, number] {
-  return [0, 2, 4].map((p) => parseInt(hex.substring(p, p + 2), 16)) as [
-    number,
-    number,
-    number,
-  ];
+  return [0, 2, 4].map((p) => parseInt(hex.substring(p, p + 2), 16)) as [number, number, number];
 }
 
 /**
@@ -48,11 +44,7 @@ export function rgbToHex(r: number, g: number, b: number): string {
 /**
  * Converts RGB values (0-255) to HSL values (0-1).
  */
-export function rgbToHsl(
-  r: number,
-  g: number,
-  b: number,
-): [number, number, number] {
+export function rgbToHsl(r: number, g: number, b: number): [number, number, number] {
   r /= 255;
   g /= 255;
   b /= 255;
