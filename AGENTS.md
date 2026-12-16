@@ -35,6 +35,13 @@ Justfile:
 just lint
 ```
 
+### Format
+Justfile:
+```bash
+just fmt
+just fmt-check
+```
+
 ### Preview production build
 Justfile:
 ```bash
@@ -70,9 +77,7 @@ Follow the existing code in `src/` and ESLint rules.
 - Prefer named imports over default when library exports encourage it.
 
 ### Formatting
-- Use the existing style in each file (some files use single quotes,
-  others use double quotes; do not mass-format).
-- Semicolons are present in some files; keep consistency per file.
+- oxfmt with default settings; run `just fmt` before committing.
 - Keep JSX readable: multi-line props when there are several props.
 
 ### TypeScript usage
