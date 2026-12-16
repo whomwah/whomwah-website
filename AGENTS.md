@@ -55,7 +55,7 @@ just preview
   `noUncheckedSideEffectImports` enabled.
 
 ## Deployment
-- Deno Deploy uses `jsr:@std/http/file-server` and excludes node_modules.
+- GitHub Pages, via `.github/workflows/deploy.yml` on push to `main`.
 - Static build output is `dist/`.
 
 ## Code style guidelines
