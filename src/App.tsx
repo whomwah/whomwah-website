@@ -7,12 +7,10 @@ import { Html } from "./lib/html";
 import { hslToHex } from "./lib/color";
 import "./App.css";
 
-const clamp = (value: number, min: number, max: number) =>
-  Math.min(max, Math.max(min, value));
+const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value));
 
 const createPalette = () => {
-  const randomInRange = (min: number, max: number) =>
-    min + Math.random() * (max - min);
+  const randomInRange = (min: number, max: number) => min + Math.random() * (max - min);
 
   const hue = randomInRange(0, 360) / 360;
   const saturation = randomInRange(0.75, 0.92);

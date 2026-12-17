@@ -13,7 +13,7 @@ My personal website https://whomwah.com built with React, TypeScript and Vite.
 
 ### Prerequisites
 
-- Node.js (v18+ recommended)
+- Node.js (v24, see `.nvmrc`)
 - npm or yarn
 
 ### Installation
@@ -55,17 +55,16 @@ The build files will be located in the `dist` directory.
 
 ## Deployment
 
-This site is deployed using [Deno Deploy](https://deno.com/deploy).
+Pushing to `main` builds the site and deploys it to [GitHub Pages](https://pages.github.com/).
 
 Other compatible static site hosting services include:
 
-- GitHub Pages
 - Netlify
 - Vercel
 
 ## Technologies Used
 
-- [Deno](https://deno.com/)
+- [Node.js](https://nodejs.org/)
 - [React](https://react.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Vite](https://vitejs.dev/)

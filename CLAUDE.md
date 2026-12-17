@@ -8,6 +8,8 @@ See AGENTS.md for full project structure, conventions, and guidelines.
 just dev       # dev server
 just build     # tsc + vite build
 just lint      # eslint
+just fmt       # oxfmt (write)
+just fmt-check # oxfmt (check only)
 just preview   # preview production build
 ```
 

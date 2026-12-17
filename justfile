@@ -13,6 +13,14 @@ build:
 lint:
     npm run lint
 
+# Format the codebase with oxfmt
+fmt:
+    npm run fmt
+
+# Check formatting without writing
+fmt-check:
+    npm run fmt:check
+
 # Preview the production build
 preview:
     npm run preview
